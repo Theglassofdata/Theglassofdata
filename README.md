@@ -8,14 +8,14 @@
 </p>
 
 <p align="center">
+  <img src="./data-knight.svg" width="800" alt="The Data Knight standing on a Gotham rooftop, cape flying in the rain"/>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/STATUS-PATROLLING%20GOTHAM-000000?style=for-the-badge&labelColor=FFD700&color=000000" />
   <img src="https://img.shields.io/badge/THREAT%20LEVEL-ZERO%20DOWNTIME-FFD700?style=for-the-badge&labelColor=000000" />
   <img src="https://img.shields.io/badge/LOCATION-LONG%20BEACH%2C%20CA-1a1a1a?style=for-the-badge&labelColor=FFD700" />
 </p>
-
-<!-- Drop a Bat-Signal / Gotham GIF here for extra drama:
-<p align="center"><img src="YOUR_GIF_URL" width="420" alt="Bat-Signal"/></p>
--->
 
 ---
 
@@ -27,7 +27,7 @@
 ╠══════════════════════════════════════════════════════════╣
 ║  ALIAS ........ The Data Knight                          ║
 ║  CALLSIGN ..... Staff Database Engineer                  ║
-║  EXPERIENCE ... 6 years in the shadows (Data / AI / ML) ║
+║  EXPERIENCE ... 7+ years in the shadows (Data / AI / ML) ║
 ║  BASE ......... Long Beach, CA  (the Batcave, remote)    ║
 ║  WEAPONS ...... Spark • Airflow • Kafka • Flink • SQL    ║
 ║  GADGETS ...... AWS • Azure • Docker • Kubernetes        ║
