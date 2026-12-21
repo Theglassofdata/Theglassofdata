@@ -27,7 +27,7 @@
 ╠══════════════════════════════════════════════════════════╣
 ║  ALIAS ........ The Data Knight                          ║
 ║  CALLSIGN ..... Staff Database Engineer                  ║
-║  EXPERIENCE ... 7+ years in the shadows (Data / AI / ML) ║
+║  EXPERIENCE ... 6 years in the shadows (Data / AI / ML) ║
 ║  BASE ......... Long Beach, CA  (the Batcave, remote)    ║
 ║  WEAPONS ...... Spark • Airflow • Kafka • Flink • SQL    ║
 ║  GADGETS ...... AWS • Azure • Docker • Kubernetes        ║
